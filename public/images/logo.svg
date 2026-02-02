@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 50">
+  <defs>
+    <!-- Gradient for N icon -->
+    <linearGradient id="nGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B35"/>
+      <stop offset="100%" style="stop-color:#E64500"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- N Icon Box with gradient -->
+  <rect x="0" y="5" width="42" height="42" rx="8" fill="url(#nGradient)"/>
+  
+  <!-- Stylized N with road/motion effect -->
+  <text x="10" y="37" font-family="Arial Black, sans-serif" font-size="30" font-weight="900" fill="white">N</text>
+  
+  <!-- Small car silhouette under N -->
+  <ellipse cx="21" cy="42" rx="12" ry="3" fill="white" opacity="0.4"/>
+  
+  <!-- Speed lines -->
+  <line x1="5" y1="20" x2="12" y2="20" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <line x1="3" y1="26" x2="10" y2="26" stroke="white" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+  
+  <!-- NOORHA text - bold modern -->
+  <text x="52" y="35" font-family="Arial Black, sans-serif" font-size="24" font-weight="900" fill="#1a1a1a" letter-spacing="1">NOORHA</text>
+  
+  <!-- TRANSPORT text - lighter weight -->
+  <text x="180" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="500" fill="#FF5722" letter-spacing="2">TRANSPORT</text>
+  
+  <!-- Subtle underline accent -->
+  <rect x="52" y="42" width="120" height="2" rx="1" fill="#FF5722" opacity="0.3"/>
+</svg>
